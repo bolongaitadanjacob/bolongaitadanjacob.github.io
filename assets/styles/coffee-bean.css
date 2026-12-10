@@ -1,0 +1,680 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #211b17;
+    font-family: "Lato", sans-serif;
+}
+
+.clear {
+    clear: both;
+}
+
+.header {
+    height: 60px;
+    padding: 16px 7.5%;
+    background-color: #ffffff;
+}
+
+.logo {
+    float: left;
+    margin: 0;
+    color: #806457;
+    font-family: "Montserrat", sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.header-links {
+    float: right;
+    margin-top: 6px;
+}
+
+.header-links a {
+    display: inline-block;
+    margin-left: 15px;
+    color: #211b17;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+.hero {
+    height: 900px;
+    background-color: #100e0d;
+    background-image: url("../hero-coffee.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+.fresh-taste {
+    color: #624935;
+}
+
+.hero-text {
+    width: 65%;
+    padding: 202px 7.5% 0 7.5%;
+    color: #ffffff;
+}
+.hero-text h1 {
+    margin: 0 0 8px 0;
+    color: #c2a083;
+    font-family: "Oswald", sans-serif;
+    font-size: 90px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.hero-text p {
+    margin: 0 0 16px 0;
+    color: #f2eeea;
+    font-family: "Lato", sans-serif;
+    font-size: 24px;
+}
+
+.shop-button {
+    display: inline-block;
+    padding: 15px 20px;
+    background-color: #30231c;
+    color: #ffffff;
+    font-family: "Lato", sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.promotions {
+    padding: 48px 7.5% 50px 7.5%;
+    text-align: center;
+}
+
+.promo-card {
+    position: relative;
+    float: left;
+    width: 48.5%;
+    height: 274px;
+    margin: 0 0.75%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    text-align: left;
+}
+
+.promo-seasonal {
+    background-image: url("../promo-seasonal-coffee.webp");
+}
+
+.promo-bundle {
+    background-image: url("../promo-coffee-bundle.webp");
+}
+
+.promo-text {
+    position: absolute;
+    top: 31%;
+    left: 8%;
+    width: 82%;
+    color: #ffffff;
+    text-shadow: 1px 1px 3px #241a14;
+}
+
+.promo-text h3 {
+    margin: 0 0 9px 0;
+    color: #ffffff;
+    font-family: "Oswald", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.promo-text a {
+    color: #ffffff;
+    font-family: "Lato", sans-serif;
+    font-size: 10px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.section {
+    padding: 22px 7.5% 28px 7.5%;
+    text-align: center;
+}
+
+.section-kicker {
+    margin: 0 0 4px 0;
+    color: #b79a7d;
+    font-family: "Playfair Display", serif;
+    font-size: 15px;
+    font-style: italic;
+    text-align: center;
+}
+
+.section h2,
+.reservation h2 {
+    margin: 0 0 7px 0;
+    color: #2b211b;
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.section hr,
+.reservation hr {
+    width: 160px;
+    margin: 0 auto 24px auto;
+    border: 0;
+    border-top: 1px solid #b99b7d;
+}
+
+.product-grid {
+    text-align: center;
+}
+
+.product-card {
+    float: left;
+    width: 23.5%;
+    margin: 0 0.75% 20px 0.75%;
+    background-color: #ffffff;
+    text-align: left;
+}
+
+.product-card img {
+    display: block;
+    width: 100%;
+    height: 333px;
+    background-color: #dddddd;
+}
+
+.product-card p {
+    margin: 5px 3px;
+    color: #514940;
+    font-family: "Lato", sans-serif;
+    font-size: 10px;
+}
+
+.product-card .product-name {
+    margin-top: 8px;
+    color: #211b17;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.product-card .product-rating {
+    margin-top: 2px;
+    margin-bottom: 2px;
+    color: #b49470;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.product-card .product-price {
+    color: #514439;
+    font-size: 10px;
+}
+
+.discount-banner {
+    position: relative;
+    height: 274px;
+    margin: 28px 7.5% 58px 7.5%;
+    background-color: #1b1714;
+    background-image: url("../discount-img.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+.discount-text {
+    position: absolute;
+    top: 25%;
+    left: 0;
+    width: 100%;
+    text-align: center;
+}
+
+.discount-text p {
+    margin: 0 0 8px 0;
+    color: #ffffff;
+    font-family: "Playfair Display", serif;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.discount-text h2 {
+    display: inline-block;
+    margin: 0 0 12px 0;
+    padding: 12px 24px;
+    border-radius: 35px;
+    background-color: rgba(20, 17, 15, 0.62);
+    color: #ffffff;
+    font-family: "Oswald", sans-serif;
+    font-size: 27px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.discount-text a {
+    display: block;
+    width: 125px;
+    margin: 0 auto;
+    padding: 12px 10px;
+    background-color: rgba(255, 255, 255, 0.78);
+    color: #3b3028;
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    opacity: 0.65;  
+}
+
+.sale-section {
+    padding-top: 0;
+    padding-bottom: 35px;
+}
+
+/* FEATURE BANNERS */
+.features {
+    padding: 0 7.5% 16px 7.5%;
+    text-align: center;
+}
+
+.feature-card {
+    position: relative;
+    float: left;
+    width: 48.5%;
+    height: 274px;
+    margin: 0 0.75% 28px 0.75%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    text-align: left;
+}
+
+.feature-beans {
+    background-image: url("../feature-coffee-bean-varieties1.webp");
+}
+
+.feature-barista {
+    background-image: url("../feature-barista.webp");
+}
+
+.feature-skills {
+    background-image: url("../sale-white-cup.webp");
+}
+
+.feature-modern {
+    background-image: url("../ads-img6.webp");
+}
+
+.feature-text {
+    position: absolute;
+    top: 32%;
+    left: 8%;
+    width: 82%;
+    color: #ffffff;
+    text-shadow: 1px 1px 3px #17110d;
+}
+
+.feature-text h3 {
+    margin: 0 0 9px 0;
+    color: #ffffff;
+    font-family: "Oswald", sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.feature-text a {
+    color: #ffffff;
+    font-family: "Lato", sans-serif;
+    font-size: 10px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.reservation {
+    padding: 25px 7.5% 48px 7.5%;
+    text-align: center;
+}
+
+.reservation h2 {
+    margin-bottom: 8px;
+    font-size: 22px;
+}
+
+.reservation hr {
+    margin-bottom: 36px;
+}
+
+.form-box {
+    float: left;
+    width: 49%;
+    height: 500px;
+    margin: 0 0.5%;
+    padding: 22px 24px;
+    background-color: #f1f0ef;
+    text-align: left;
+}
+
+.form-box h3 {
+    margin: 0 0 15px 0;
+    color: #332a24;
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.form-box label {
+    display: block;
+    margin: 8px 0 4px 0;
+    color: #3c342e;
+    font-family: "Lato", sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #e0dedc;
+    background-color: #ffffff;
+    color: #514940;
+    font-family: "Lato", sans-serif;
+    font-size: 11px;
+}
+
+.form-box select {
+    height: 31px;
+}
+
+.form-box textarea {
+    height: 142px;
+}
+
+.form-subtitle {
+    margin: 13px 0 6px 0;
+    color: #332a24;
+    font-family: "Lato", sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.time-label {
+    margin: 10px 0 5px 0;
+    color: #3c342e;
+    font-family: "Lato", sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.radio-options {
+    text-align: center;
+}
+
+.radio-options input {
+    display: inline-block;
+    width: auto;
+    margin: 0 2px 0 5px;
+    padding: 0;
+}
+
+.radio-options label {
+    display: inline-block;
+    margin: 0 4px 0 0;
+    color: #514940;
+    font-size: 10px;
+    font-weight: normal;
+}
+
+.payment-title {
+    margin: 10px 0 4px 0;
+    color: #332a24;
+    font-family: "Lato", sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.form-box .payment-cards {
+    display: block;
+    width: 170px;
+    height: auto;
+    margin: 0 auto;
+    padding: 0;
+    border: 0;
+    background-color: transparent;
+}
+
+.payment-note {
+    margin: 2px 0 5px 0;
+    color: #514940;
+    font-family: "Lato", sans-serif;
+    font-size: 10px;
+    text-align: center;
+}
+
+.terms-row {
+    margin: 8px 0;
+}
+
+.form-box .terms-row input {
+    display: inline-block;
+    width: auto;
+    margin: 0 4px 0 0;
+    padding: 0;
+}
+
+.form-box .terms-row label {
+    display: inline-block;
+    margin: 0;
+    color: #514940;
+    font-size: 10px;
+    font-weight: normal;
+}
+
+.form-box .submit-button {
+    display: block;
+    width: 100%;
+    padding: 9px;
+    border: 0;
+    background-color: #c19b77;
+    color: #ffffff;
+    font-family: "Lato", sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.footer {
+    height: 290px;
+    padding: 43px 7.5% 0 7.5%;
+    background-color: #20140f;
+    background-image: url("../footer-coffee-beans.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    color: #ffffff;
+}
+
+.footer-column {
+    float: left;
+    width: 24%;
+    height: 180px;
+    margin: 0 0.5%;
+    text-align: left;
+}
+
+.footer-column h3 {
+    margin: 0 0 12px 0;
+    color: #ffffff;
+    font-family: "Oswald", sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.footer-column p {
+    margin: 2px 0;
+    color: #f0be92;
+    font-family: "Lato", sans-serif;
+    font-size: 13px;
+}
+.footer-column p.weekday {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.footer-column p span {
+    float: right;
+}
+
+.footer-column p.hours-row {
+    margin: 3px 0;
+    color: #ffffff;
+    font-family: "Lato", sans-serif;
+    font-size: 13px;
+}
+
+.footer-column p.hours-row span {
+    float: none;
+    display: inline-block;
+}
+
+.hours-day {
+    width: 38%;
+    text-align: left;
+}
+
+.hours-leader {
+    width: 20%;
+    color: #ffffff;
+    text-align: left;
+}
+
+.hours-availability {
+    width: 42%;
+    color: #ffffff;
+    text-align: left;
+}
+
+.hours-heading .hours-day {
+    text-align: left;
+}
+
+.hours-heading {
+    font-weight: bold;
+}
+
+.footer-column .footer-heading-line {
+    margin-bottom: 5px;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.footer-column .post-title {
+    margin-top: 7px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.footer-column .post-date {
+    margin-top: 1px;
+    color: #f0be92;
+    font-size: 11px;
+}
+
+.footer-column .footer-subheading {
+    margin: 17px 0 13px 0;
+    font-size: 15px;
+}
+
+.footer-column .location-title {
+    margin-top: 7px;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.footer-search {
+    margin: 0;
+    padding: 0;
+}
+
+.search-field {
+    width: 138px;
+    height: 35px;
+    padding: 5px;
+    border: 0;
+    background-color: #ffffff;
+}
+
+.search-button {
+    width: 68px;
+    height: 35px;
+    border: 0;
+    background-color: #c9a47f;
+    color: #211b17;
+    font-family: "Lato", sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.footer-bottom {
+    height: 47px;
+    margin: 22px -8.8235% 0 -8.8235%;
+    padding: 11px 7.5% 0 7.5%;
+    background-color: #180e0b;
+    text-align: center;
+}
+
+.footer-brand,
+.copyright {
+    float: left;
+    width: 33%;
+    margin: 4px 0;
+    color: #ffffff;
+    font-family: "Oswald", sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.social-icons {
+    float: left;
+    width: 34%;
+    text-align: center;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin: 0 3px;
+}
+
+.social-icons img {
+    width: 20px;
+    height: 20px;
+}
+
+.copyright {
+    color: #e0d7ce;
+    font-family: "Lato", sans-serif;
+    font-size: 13px;
+    font-weight: normal;
+    text-align: right;
+}
+
